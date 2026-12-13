@@ -21,7 +21,7 @@
 From year 2020 to 2025, Alameda County faced decrease of 8% in employment levels, and 29.9% increase in average weekly wage growth, showing signs of breaking point in the hospital sector...
 (rising costs + shrinking workforce).
 
-[Insight Report](/.[API]%20Hospital%20Wages%20%26%20Employment%20Trend%20Analysis%20[2020-2025]/Insight_Report/Insights%20Report.pdf)
+The analysis is concluded in an [Insight Report](/.[API]%20Hospital%20Wages%20%26%20Employment%20Trend%20Analysis%20[2020-2025]/Insight_Report/Insights%20Report.pdf).
 
 ---
 
