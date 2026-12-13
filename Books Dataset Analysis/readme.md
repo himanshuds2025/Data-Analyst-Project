@@ -2,7 +2,7 @@
 
 | KPIs & Trend | Authors & Books | Readers & Demographics |
 |:---:|:---:|:---:|
-| ![A](/images/l.png)
+| ![KPIs](/images/l.png)
 # Objective
 This project's objective was to work with Book's dataset from kaggle and vizualise it in PowerBI. DAX queries, measures, and calculated columns were used in this project.
 
