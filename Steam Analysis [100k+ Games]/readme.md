@@ -2,9 +2,9 @@
 
 https://github.com/user-attachments/assets/78cc3044-d4e3-4ca6-afaf-8b046a4e80b5
 
-# Overview
+# Project 
 
-Cleaned and analysed 100k+ Steam Games Data in Python, performed EDA, finished up with a dashboard in PowerBI.
+Cleaned 100k+ Steam Games Data in Python, finished up with a dashboard in PowerBI, consisting the required business requirements.
 
 # Business Requirements: 
 
