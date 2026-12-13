@@ -4,9 +4,11 @@
 |:---:|
 | ![KPIs](/Books%20Dataset%20Analysis/images/1.png) |
 | Authors & Books |
+|:---:|
+| ![Authors & Books](/Books%20Dataset%20Analysis/images/2.png) |
 | Readers & Demographics |
-:---:|:---:|
- ![Authors & Books](/Books%20Dataset%20Analysis/images/2.png) | ![Readers & Demographics](/Books%20Dataset%20Analysis/images/3.png) |
+|:---:|
+| ![Readers & Demographics](/Books%20Dataset%20Analysis/images/3.png) |
 # Objective
 This project's objective was to work with Book's dataset from kaggle and vizualise it in PowerBI. DAX queries, measures, and calculated columns were used in this project.
 
