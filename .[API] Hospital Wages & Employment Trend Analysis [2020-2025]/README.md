@@ -1,3 +1,8 @@
+## Dashboard (TABLEAU)
+
+![ashboard](Images/Dashboard%20Image.png)
+
+
 ## Project Overview
 
   This project analyzes county-level hospital labor trends to address a real business problem in the U.S. healthcare sector.
@@ -71,11 +76,6 @@ From year 2020 to 2025, Alameda County faced decrease of 8% in employment levels
 - National ECI Growth Rate VS County Wage Growth
 
 ![Image](Images/10_wage%20growth%20in%20contrast%20with%20nation%20avg.png)
-
-
-## Dashboard (TABLEAU)
-
-![ashboard](Images/Dashboard%20Image.png)
 
 
 ---
